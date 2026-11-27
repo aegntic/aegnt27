@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover-16x9.jpg" alt="aegnt27 — aegnt-27: The Human Peak Protocol - Where AI Achieves Peak Human Authenticity" width="100%" />
+</p>
+
 # aegnt-27: The Human Peak Protocol 🧬🚀
 
 **Where AI Achieves Peak Human Authenticity**
